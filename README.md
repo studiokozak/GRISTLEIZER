@@ -2,7 +2,7 @@
   <img src="Captures/Studio_Kozak.png" width="500">
 </p>
 
-# GRISTLEIZER
+<h1 align="center">GRISTLEIZER</h1>
 
 LFO-driven dirty tremolo/filter, built to add grit and movement to pretty much anything.
 
@@ -30,6 +30,11 @@ It's built for guitar, synths, drums and vocals, anywhere you want organic movem
 
 This plugin is a personal, independent reinterpretation of that effect. It's not an emulation of, or affiliated with, any official Gristleizer hardware, Throbbing Gristle, Chris Carter, or Roy Gwinn. Think of it as one more instrument inspired by that idea, built from scratch.
 
+## What's new in version 2.1
+
+- The **SAVE** button is replaced by a **☰** menu with **Overwrite**, **Save As...** and **Preset Manager**, so you can no longer overwrite a preset by accident
+- When the plugin is switched off, the display now goes properly dark
+
 ## What's new in version 2.0
 
 - **A brand-new interface**, styled like a piece of rack hardware, with a resizable window
@@ -45,9 +50,9 @@ Your songs made with version 1.0 open with all their settings. The **SPEED** kno
 ## Installation
 
 1. Download the archive for your system.
-   - **macOS**: `Gristleizer-2.0.0-macOS.zip` (`Gristleizer.vst3`, and `Gristleizer.component` for AU)
-   - **Windows**: `Gristleizer-2.0.0-Windows.zip` (`Gristleizer.vst3`)
-   - **Linux**: `Gristleizer-2.0.0-Linux.zip` (`Gristleizer.vst3` and `Gristleizer.lv2`)
+   - **macOS**: `Gristleizer-2.1.0-macOS.zip` (`Gristleizer.vst3`, and `Gristleizer.component` for AU)
+   - **Windows**: `Gristleizer-2.1.0-Windows.zip` (`Gristleizer.vst3`)
+   - **Linux**: `Gristleizer-2.1.0-Linux.zip` (`Gristleizer.vst3` and `Gristleizer.lv2`)
 2. Unzip the downloaded archive.
 3. Copy the files into your system's plugin folder.
 
@@ -61,7 +66,7 @@ Your songs made with version 1.0 open with all their settings. The **SPEED** kno
 
 4. Restart your DAW and rescan plugins if needed (often automatic).
 
-If you are updating from version 1.0, replace the old files with the new ones in the same folder, so that your DAW does not find two copies.
+If you are updating from an earlier version, replace the old files with the new ones in the same folder, so that your DAW does not find two copies.
 
 ## macOS Security
 
@@ -127,7 +132,7 @@ When you touch a control, its name and value appear for a moment in the display 
 The **preset bar** at the top of the window gives quick access to your presets.
 - **◀** and **▶** load the previous or next preset
 - Click the **preset name** to open or close the preset manager. An asterisk (**\***) means you changed the settings since loading it.
-- **SAVE** saves your changes into the current preset (a factory preset asks for a new name instead)
+- The **☰** button opens a small menu. **Overwrite** saves your changes into the current preset and names it, so you always know what you replace (it is greyed out for a factory preset). **Save As...** saves a new preset, and **Preset Manager** opens or closes the manager.
 - **A** and **B** hold two sets of settings to compare two ideas, and **A>B** (or **B>A**) copies the current settings to the other side
 
 The **preset manager** opens over the panel.
